@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CodexVolvo / LOLVOLVO — Terms and Privacy</title>
+<style>body{font:17px/1.65 system-ui,sans-serif;color:#202b36;background:#f5f7fa;margin:0}main{max-width:760px;margin:48px auto;padding:36px;background:white;border-radius:16px}h1{line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}a{color:#145cac}small{color:#526170}@media(max-width:800px){main{margin:0;padding:24px;border-radius:0}}</style>
+<main>
+<small>Personal application · Last updated 11 December 2026</small>
+<h1>CodexVolvo / LOLVOLVO</h1>
+<p>Terms of use and privacy information for a personal, non-commercial Volvo vehicle monitoring application maintained by <a href="https://github.com/Lazlar">Lazlar</a>.</p>
+<h2>Purpose and access</h2>
+<p>This application is intended solely for its owner's use with their own Volvo vehicle. It reads vehicle identification and specifications, supported energy capabilities, and battery and charging information through the official Volvo Cars APIs. It is not offered as a service to the public.</p>
+<p>The current application does not send vehicle control commands, change charging settings, or request vehicle location. It is not affiliated with or endorsed by Volvo Cars. Volvo Cars' own terms and account requirements continue to apply.</p>
+<h2>Data processing</h2>
+<p>The local application stores an API key, OAuth client credentials, authorization tokens, and the selected vehicle's VIN on the owner's computer. It does not store the owner's Volvo ID password. Authorization occurs through Volvo ID. Tokens are used to read authorized vehicle data and renew access.</p>
+<p>Requested vehicle data is retrieved through a local Model Context Protocol (MCP) server. When used in Codex, requested data and tool results may be included in the conversation and processed by OpenAI under the owner's applicable account settings and <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>. Data is therefore not guaranteed to remain solely on the owner's computer.</p>
+<p>The application does not sell vehicle data and does not operate a separate public vehicle-data backend. Volvo Cars processes account and vehicle information according to its own applicable privacy notices. Local temporary caching may retain readings in memory; conversation records are handled separately by the chat service.</p>
+<h2>Storage and removal</h2>
+<p>Local credentials and tokens are retained until replaced or deleted by the owner. The owner can stop the local server, remove its configuration from Codex, delete the local credential file, and revoke application access through Volvo's account controls where available. Deleting local files does not delete records already retained by Volvo or OpenAI; those are managed through the respective services.</p>
+<h2>Accuracy and availability</h2>
+<p>Vehicle readings can be delayed, cached, incomplete or unavailable. The application is experimental and provided as available, without a promise of continuous operation or accuracy. It must not be relied on for safety-critical decisions. Check the vehicle or official Volvo Cars app when confirmation is needed. Nothing in these terms excludes rights that cannot lawfully be excluded.</p>
+<h2>This website</h2>
+<p>This informational page contains no vehicle data, credentials, analytics scripts, or application-added cookies. It is hosted by GitHub Pages. GitHub may process technical visitor information, including IP addresses, for hosting and security under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>Contact and changes</h2>
+<p>For questions, use the maintainer's <a href="https://github.com/Lazlar">GitHub profile</a> and any contact method they make available there. Do not post passwords, tokens, VINs, vehicle locations or other private vehicle data in public issues.</p>
+<p>This page may be updated to reflect changes to the personal application. The date above identifies the current version. Any future addition of vehicle control or other data access requires a corresponding review of permissions and this information.</p>
+</main>
+</html>
