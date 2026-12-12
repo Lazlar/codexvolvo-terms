@@ -5,7 +5,7 @@
 <title>CodexVolvo / LOLVOLVO — Terms and Privacy</title>
 <style>body{font:17px/1.65 system-ui,sans-serif;color:#202b36;background:#f5f7fa;margin:0}main{max-width:760px;margin:48px auto;padding:36px;background:white;border-radius:16px}h1{line-height:1.2}h2{font-size:1.2rem;margin-top:2rem}a{color:#145cac}small{color:#526170}@media(max-width:800px){main{margin:0;padding:24px;border-radius:0}}</style>
 <main>
-<small>Personal application · Last updated 11 December 2026</small>
+<small>Personal application · Last updated 12 December 2026</small>
 <h1>CodexVolvo / LOLVOLVO</h1>
 <p>Terms of use and privacy information for a personal, non-commercial Volvo vehicle monitoring application maintained by <a href="https://github.com/Lazlar">Lazlar</a>.</p>
 <h2>Purpose and access</h2>
@@ -15,6 +15,9 @@
 <p>The local application stores an API key, OAuth client credentials, authorization tokens, and the selected vehicle's VIN on the owner's computer. It does not store the owner's Volvo ID password. Authorization occurs through Volvo ID. Tokens are used to read authorized vehicle data and renew access.</p>
 <p>Requested vehicle data is retrieved through a local Model Context Protocol (MCP) server. When used in Codex, requested data and tool results may be included in the conversation and processed by OpenAI under the owner's applicable account settings and <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a>. Data is therefore not guaranteed to remain solely on the owner's computer.</p>
 <p>The application does not sell vehicle data and does not operate a separate public vehicle-data backend. Volvo Cars processes account and vehicle information according to its own applicable privacy notices. Local temporary caching may retain readings in memory; conversation records are handled separately by the chat service.</p>
+<h2>Private dashboard and map</h2>
+<p>The Hemma web dashboard and personal Android client connect to the owner's Windows computer over HTTPS through a private Tailscale network. The Android package contains no Volvo API credentials and does not request the phone's GPS location. Each browser or app is paired separately and stores a session cookie.</p>
+<p>When the owner opens the vehicle position view, the server reads the last reported vehicle position and sends its coordinates to Photon, operated by Komoot, to look up a nearby address. The map loads tiles from OpenStreetMap's tile service; tile requests disclose the viewed map area and the client's IP address. This is on demand, not continuous tracking. The current address is cached temporarily in server memory; no journey history is stored by Hemma. Map and address data may be inaccurate or unavailable. These services process requests under their own privacy policies.</p>
 <h2>Storage and removal</h2>
 <p>Local credentials and tokens are retained until replaced or deleted by the owner. The owner can stop the local server, remove its configuration from Codex, delete the local credential file, and revoke application access through Volvo's account controls where available. Deleting local files does not delete records already retained by Volvo or OpenAI; those are managed through the respective services.</p>
 <h2>Accuracy and availability</h2>
